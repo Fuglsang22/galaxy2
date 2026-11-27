@@ -1,0 +1,25 @@
+project:
+  type: sdca-theme
+
+website:
+  title: "GALAXY-2"
+  site-url: "https://steno-aarhus.github.io/galaxy2/"
+  repo-url: "https://github.com/steno-aarhus/galaxy2"
+  navbar:
+    pinned: true
+    left:
+      - text: "Welcome"
+        href: index.qmd
+    tools:
+      - icon: github
+        href: "https://github.com/steno-aarhus/galaxy2"
+        aria-label: "GitHub icon: Source repository"
+  sidebar:
+    contents:
+      - index.qmd
+
+format:
+  sdca-theme-html:
+    theme:
+      - brand
+      - custom-styles.scss
