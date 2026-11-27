@@ -1,8 +1,10 @@
-# galaxy2: TODO add more to title
+# GALAXY-2: Oral Galactose as a Substrate for Post-Exercise Skeletal Muscle Glycogen Repletion in Individuals with Type 1 Diabetes
 
 <!-- TODO: Add description of project -->
 
-> [!TIP] This website repository was generated from the
+> [!TIP]
+>
+> This website repository was generated from the
 > [`template-website`](https://github.com/seedcase-project/template-website)
 > Seedcase template :tada:
 
