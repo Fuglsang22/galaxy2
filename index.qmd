@@ -36,7 +36,8 @@ Vi undersøger også, hvordan galaktose kommer ind i muskelcellerne, og hvilke p
 
 Otte personer med type 1-diabetes og otte personer uden diabetes deltager på to forsøgsdage. På begge dage træner deltagerne det ene ben i 30 minutter, mens det andet ben hviler. Derefter drikker de enten galaktose alene eller galaktose sammen med glukose. Alle prøver begge drikke, og rækkefølgen afgøres ved lodtrækning.
 
-![](projektoversigt.jpg){width=100% fig-alt="Oversigt over forsøget"}
+![](Projektoversigt.png){width=100% fig-alt="Oversigt over forsøget"}
+
 
 Med en PET-skanning og et radioaktivt mærket sporstof undersøger vi optagelsen i muskler og andre organer. Sporstoffet hedder FDGal og ligner galaktose. Skanningen giver os mulighed for at sammenligne det trænede ben med det ben, der har været i hvile. Vi tager også blodprøver for at måle galaktose og blodsukker.
 
