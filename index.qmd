@@ -7,7 +7,7 @@ toc-title: "På denne side"
 toc-depth: 2
 ---
 
-![](steno-region-midt.jpg){width=100% fig-alt="Steno Diabetes Center Aarhus og Region Midtjylland"}
+
 ## Om projektet
 
 I GALAXY-2 undersøger vi, hvordan kroppen optager og omsætter sukkerstoffet galaktose efter træning. Vi har særligt fokus på musklerne og på personer med type 1-diabetes.
@@ -45,6 +45,8 @@ Med en PET-skanning og et radioaktivt mærket sporstof undersøger vi optagelsen
 I laboratoriet undersøger vi muskelceller for at forstå, hvordan galaktose transporteres ind i cellerne og bliver der. Vi ser blandt andet på betydningen af insulin, og om glukose og galaktose konkurrerer om optagelsen. Celleforsøgene hjælper os med at forklare de mekanismer, som ligger bag resultaterne hos deltagerne.
 
 ## Hvem står bag
+
+![](steno-region-midt.jpg){width=100% fig-alt="Steno Diabetes Center Aarhus og Region Midtjylland"}
 
 Projektet udføres ved Steno Diabetes Center Aarhus, Aarhus Universitetshospital og Aarhus Universitet i samarbejde med Nuklearmedicin og PET.
 
