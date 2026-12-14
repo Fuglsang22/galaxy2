@@ -47,8 +47,6 @@ I laboratoriet undersøger vi muskelceller for at forstå, hvordan galaktose tra
 
 ## Hvem står bag
 
-![](steno-region-midt.jpg){width=100% fig-alt="Steno Diabetes Center Aarhus og Region Midtjylland"}
-
 Projektet udføres ved Steno Diabetes Center Aarhus, Aarhus Universitetshospital og Aarhus Universitet i samarbejde med Nuklearmedicin og PET.
 
 Projektleder er Esben Søndergaard.
